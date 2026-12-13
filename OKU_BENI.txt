@@ -1,0 +1,17 @@
+﻿Bahçe İşleri Veritabanı Yönetim ve Sipariş Otomasyonu - Kurulum Rehberi
+======================================================================
+
+1. VERİTABANI KURULUMU
+   - BahceIsleriDB_Kurulum.sql dosyasını SQL Server Management Studio (SSMS) ile açıp çalıştırın (F5).
+   - Bu işlem BahceIsleriDB veritabanını, 8 tabloyu, PK/FK ilişkilerini, örnek verileri ve
+     vw_GenisletilmisSatisTablosu görünümünü (VIEW) otomatik oluşturur.
+
+2. BAĞLANTI AYARI (GEREKİRSE)
+   - Varsayılan bağlantı dizesi yerel SQL Server (Server=.;) içindir.
+   - Bilgisayarınızdaki SQL Server sunucu adı farklıysa (örneğin .\SQLEXPRESS),
+     Data\DbHelper.cs dosyasındaki ConnectionString satırını güncelleyin.
+
+3. UYGULAMAYI ÇALIŞTIRMA
+   - Visual Studio ile BahceIsleriOtomasyon.csproj dosyasını açıp F5'e basın,
+     veya proje klasöründe terminal açıp şu komutu çalıştırın:
+     dotnet run
